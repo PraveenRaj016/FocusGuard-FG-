@@ -1,0 +1,6 @@
+{
+  "name": "FocusGuard Dashboard & Companion",
+  "description": "Interactive screen-time, timetable tracking, and alert simulation console for the offline-first FocusGuard Android application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
